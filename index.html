@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Conscientização Câncer de Mama | ES</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <a href="#inicio" class="nav-logo">
+    <span class="nav-logo-icon">🎗️</span>
+    <span class="nav-logo-text">
+      Câncer de Mama
+      <span>Conscientização & Cuidado</span>
+    </span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#inicio" class="active">Início</a></li>
+    <li><a href="#sobre">Sobre</a></li>
+    <li><a href="#servicos">Informações</a></li>
+    <li><a href="#mapa">Onde Buscar Ajuda</a></li>
+    <li><a href="#contato">Equipe</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#inicio" onclick="closeMobile()">🏠 Início</a>
+  <a href="#sobre" onclick="closeMobile()">💗 Sobre o Câncer de Mama</a>
+  <a href="#servicos" onclick="closeMobile()">🩺 Informações Essenciais</a>
+  <a href="#mapa" onclick="closeMobile()">🗺️ Onde Buscar Ajuda</a>
+  <a href="#contato" onclick="closeMobile()">👩‍⚕️ Nossa Equipe</a>
+</div>
+
+<!-- HERO -->
+<section id="inicio">
+  <div class="hero-inner">
+    <div class="hero-ribbon">🎗️ Conscientização que Salva Vidas</div>
+    <h1 class="hero-title">
+      Informação é o<br>
+      <em>primeiro passo</em><br>
+      para salvar vidas
+    </h1>
+    <p class="hero-subtitle">
+      Conheça o câncer de mama, seus sinais, como prevenir e onde buscar ajuda. 
+      A informação alcança todos — mulheres e homens.
+    </p>
+    <div class="hero-ctas">
+      <a href="#sobre" class="btn-primary">Saber Mais</a>
+      <a href="#mapa" class="btn-outline">Buscar Ajuda no ES</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <span class="stat-num">2,2M</span>
+        <span class="stat-label">Casos novos/ano no mundo</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">1°</span>
+        <span class="stat-label">Câncer mais comum entre mulheres no Brasil</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">+90%</span>
+        <span class="stat-label">Taxa de sobrevida quando detectado cedo</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section id="sobre">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">O que é?</span>
+      <h2 class="section-title">Entendendo o Câncer de Mama</h2>
+      <p class="section-subtitle">Conhecer a doença é essencial para agir com rapidez e assertividade.</p>
+    </div>
+    <div class="sobre-grid">
+      <div class="sobre-card reveal">
+        <span class="sobre-card-icon">🔬</span>
+        <h3>O que é o Câncer de Mama?</h3>
+        <p>É uma doença causada pela multiplicação descontrolada de células da mama, que formam um tumor. Esses tumores podem crescer de formas diferentes: alguns evoluem rapidamente, enquanto outros se desenvolvem mais lentamente. A detecção precoce é fundamental para o sucesso do tratamento.</p>
+      </div>
+      <div class="sobre-card reveal">
+        <span class="sobre-card-icon">📊</span>
+        <h3>Incidência em Homens e Mulheres</h3>
+        <p>É o tipo de câncer mais comum entre as mulheres no Brasil e no mundo, com cerca de 2,2 milhões de casos novos por ano. Embora mais raro, homens também podem desenvolver a doença — cerca de 1% dos casos. Por isso, a informação deve alcançar <strong>todos</strong>, não só mulheres.</p>
+      </div>
+      <div class="sobre-card reveal">
+        <span class="sobre-card-icon">🧬</span>
+        <h3>Tipos de Tumores</h3>
+        <p>Existem diferentes tipos: carcinoma ductal (o mais comum), carcinoma lobular, e tipos menos frequentes como carcinoma inflamatório. Cada tipo pode ter comportamentos distintos, exigindo abordagens terapêuticas específicas. O estadiamento da doença orienta o plano de tratamento.</p>
+      </div>
+      <div class="sobre-card reveal">
+        <span class="sobre-card-icon">🎯</span>
+        <h3>Fatores de Risco</h3>
+        <p>Incluem histórico familiar, mutações genéticas (BRCA1/BRCA2), idade avançada, exposição prolongada a hormônios, obesidade, sedentarismo, consumo de álcool e tabagismo. Ter fatores de risco não significa ter a doença — mas exige atenção redobrada aos exames.</p>
+      </div>
+      <div class="highlight-box reveal">
+        <p>💬 <strong>"Prevenir é um ato de cuidado com você e com quem você ama.</strong><br>Informar-se é o primeiro passo para salvar vidas."</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INFORMAÇÕES / SERVIÇOS -->
+<section id="servicos">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">Guia Completo</span>
+      <h2 class="section-title">Informações Essenciais</h2>
+      <p class="section-subtitle">Clique em cada tópico para expandir e ler as informações importantes.</p>
+    </div>
+    <div class="info-accordion">
+
+      <div class="accordion-item reveal">
+        <button class="accordion-btn" onclick="toggleAcc(this)">
+          <span class="acc-icon">⚠️</span>
+          <span class="acc-title">Principais Sinais e Sintomas</span>
+          <span class="acc-arrow">▼</span>
+        </button>
+        <div class="accordion-body">
+          <p>Fique atenta(o) a mudanças no corpo. Os sintomas mais comuns incluem:</p>
+          <ul>
+            <li>Caroço (nódulo) na mama ou axila — indolor na maioria das vezes</li>
+            <li>Alteração no formato, tamanho ou simetria da mama</li>
+            <li>Saída de secreção pelo mamilo (especialmente sangue ou líquido claro)</li>
+            <li>Vermelhidão, inchaço ou aspecto de "casca de laranja" na pele</li>
+            <li>Mamilo invertido ou com retração</li>
+            <li>Dor persistente na mama ou na axila (menos comum)</li>
+            <li>Inchaço nos gânglios linfáticos da axila</li>
+          </ul>
+          <div class="tip">👉 Nem sempre dói no início. A ausência de dor NÃO garante que está tudo bem — por isso a atenção e o autoexame são essenciais.</div>
+        </div>
+      </div>
+
+      <div class="accordion-item reveal">
+        <button class="accordion-btn" onclick="toggleAcc(this)">
+          <span class="acc-icon">🛡️</span>
+          <span class="acc-title">Ações Preventivas</span>
+          <span class="acc-arrow">▼</span>
+        </button>
+        <div class="accordion-body">
+          <p>Embora nem todos os casos possam ser evitados, adotar hábitos saudáveis reduz os riscos significativamente:</p>
+          <ul>
+            <li>Manter alimentação equilibrada, rica em frutas, legumes e fibras</li>
+            <li>Praticar atividade física regularmente (pelo menos 150 min/semana)</li>
+            <li>Evitar consumo excessivo de álcool</li>
+            <li>Não fumar — o tabagismo aumenta os riscos de vários tipos de câncer</li>
+            <li>Manter peso adequado, evitando obesidade</li>
+            <li>Amamentar, quando possível — tem efeito protetor</li>
+            <li>Realizar exames de rotina periodicamente</li>
+          </ul>
+          <div class="tip">👉 O autoexame das mamas ajuda no autoconhecimento do corpo e na percepção de mudanças, mas <strong>não substitui</strong> a consulta médica e os exames de imagem.</div>
+
+          <!-- AUTOEXAME -->
+          <div style="margin-top:1.5rem;">
+            <div style="background:linear-gradient(135deg,#ffeef5,#ffd6e7);border-radius:14px;padding:1.2rem 1.4rem;margin-bottom:1.2rem;border-left:4px solid var(--rosa-vivo);">
+              <p style="font-weight:700;color:var(--vermelho-escuro);font-size:1rem;margin-bottom:0.2rem;">🌸 Como Fazer o Autoexame das Mamas</p>
+              <p style="font-size:0.88rem;color:var(--texto-leve);margin:0;">Realize <strong>uma vez por mês</strong>, de preferência alguns dias após a menstruação. Para quem não menstrua, escolha um dia fixo do mês.</p>
+            </div>
+
+            <!-- PASSO A PASSO -->
+            <div style="display:flex;flex-direction:column;gap:1rem;">
+
+              <!-- PASSO 1 -->
+              <div style="display:flex;align-items:center;gap:1rem;background:white;border:1px solid rgba(232,100,154,0.2);border-radius:12px;padding:1rem;">
+                <div style="flex-shrink:0;">
+                  <svg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+                    <!-- fundo -->
+                    <circle cx="40" cy="40" r="38" fill="#FFF0F5" stroke="#F4A7C0" stroke-width="1.5"/>
+                    <!-- número -->
+                    <circle cx="20" cy="20" r="10" fill="#D63384"/>
+                    <text x="20" y="25" text-anchor="middle" font-size="12" font-weight="bold" fill="white">1</text>
+                    <!-- espelho / figura olhando -->
+                    <!-- silhueta busto -->
+                    <ellipse cx="40" cy="32" rx="10" ry="12" fill="#F4A7C0" opacity="0.6"/>
+                    <!-- cabeça -->
+                    <circle cx="40" cy="18" r="7" fill="#F4A7C0"/>
+                    <!-- olhos -->
+                    <circle cx="37.5" cy="17" r="1.2" fill="#8B1A1A"/>
+                    <circle cx="42.5" cy="17" r="1.2" fill="#8B1A1A"/>
+                    <!-- seta olhar para frente -->
+                    <line x1="40" y1="42" x2="40" y2="55" stroke="#D63384" stroke-width="2" stroke-dasharray="3,2"/>
+                    <polygon points="40,60 36,53 44,53" fill="#D63384"/>
+                    <!-- braços levantados levemente -->
+                    <line x1="30" y1="35" x2="22" y2="28" stroke="#F4A7C0" stroke-width="3" stroke-linecap="round"/>
+                    <line x1="50" y1="35" x2="58" y2="28" stroke="#F4A7C0" stroke-width="3" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <div>
+                  <p style="font-weight:700;color:var(--vermelho-escuro);font-size:0.92rem;margin-bottom:3px;">Passo 1 — Olhe no espelho</p>
+                  <p style="font-size:0.85rem;color:var(--texto-leve);margin:0;">Fique de frente ao espelho com os braços relaxados ao longo do corpo. Observe o formato, tamanho e a aparência da pele das mamas. Procure por inchaço, vermelhidão ou alterações no mamilo.</p>
+                </div>
+              </div>
+
+              <!-- PASSO 2 -->
+              <div style="display:flex;align-items:center;gap:1rem;background:white;border:1px solid rgba(232,100,154,0.2);border-radius:12px;padding:1rem;">
+                <div style="flex-shrink:0;">
+                  <svg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="40" cy="40" r="38" fill="#FFF0F5" stroke="#F4A7C0" stroke-width="1.5"/>
+                    <circle cx="20" cy="20" r="10" fill="#D63384"/>
+                    <text x="20" y="25" text-anchor="middle" font-size="12" font-weight="bold" fill="white">2</text>
+                    <!-- busto -->
+                    <ellipse cx="40" cy="34" rx="10" ry="12" fill="#F4A7C0" opacity="0.6"/>
+                    <!-- cabeça -->
+                    <circle cx="40" cy="20" r="7" fill="#F4A7C0"/>
+                    <!-- braços levantados -->
+                    <line x1="30" y1="30" x2="18" y2="18" stroke="#F4A7C0" stroke-width="3" stroke-linecap="round"/>
+                    <line x1="50" y1="30" x2="62" y2="18" stroke="#F4A7C0" stroke-width="3" stroke-linecap="round"/>
+                    <!-- mãos acima da cabeça (bolinhas) -->
+                    <circle cx="18" cy="15" r="4" fill="#E8649A"/>
+                    <circle cx="62" cy="15" r="4" fill="#E8649A"/>
+                    <!-- seta para cima -->
+                    <line x1="40" y1="50" x2="40" y2="62" stroke="#D63384" stroke-width="1.5" stroke-dasharray="3,2"/>
+                  </svg>
+                </div>
+                <div>
+                  <p style="font-weight:700;color:var(--vermelho-escuro);font-size:0.92rem;margin-bottom:3px;">Passo 2 — Braços para cima</p>
+                  <p style="font-size:0.85rem;color:var(--texto-leve);margin:0;">Levante os dois braços acima da cabeça. Verifique novamente a aparência das mamas. Observe se há alteração no contorno, pele com aspecto de "casca de laranja" ou abaulamentos.</p>
+                </div>
+              </div>
+
+              <!-- PASSO 3 -->
+              <div style="display:flex;align-items:center;gap:1rem;background:white;border:1px solid rgba(232,100,154,0.2);border-radius:12px;padding:1rem;">
+                <div style="flex-shrink:0;">
+                  <svg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="40" cy="40" r="38" fill="#FFF0F5" stroke="#F4A7C0" stroke-width="1.5"/>
+                    <circle cx="20" cy="20" r="10" fill="#D63384"/>
+                    <text x="20" y="25" text-anchor="middle" font-size="12" font-weight="bold" fill="white">3</text>
+                    <!-- busto -->
+                    <ellipse cx="40" cy="38" rx="10" ry="11" fill="#F4A7C0" opacity="0.5"/>
+                    <!-- cabeça -->
+                    <circle cx="40" cy="22" r="7" fill="#F4A7C0"/>
+                    <!-- braço direito palpando mama esquerda -->
+                    <line x1="50" y1="33" x2="38" y2="38" stroke="#E8649A" stroke-width="3" stroke-linecap="round"/>
+                    <!-- mão -->
+                    <circle cx="36" cy="39" r="5" fill="#D63384" opacity="0.8"/>
+                    <!-- movimento circular -->
+                    <path d="M 30 39 Q 36 30 42 39 Q 36 48 30 39" fill="none" stroke="#D63384" stroke-width="1.5" stroke-dasharray="3,2"/>
+                  </svg>
+                </div>
+                <div>
+                  <p style="font-weight:700;color:var(--vermelho-escuro);font-size:0.92rem;margin-bottom:3px;">Passo 3 — Apalpe com movimentos circulares</p>
+                  <p style="font-size:0.85rem;color:var(--texto-leve);margin:0;">Com a mão direita, apalpe a mama esquerda usando as pontas dos dedos. Faça movimentos circulares, da parte externa em direção ao mamilo. Cubra toda a mama, incluindo a axila. Repita o processo com a mão esquerda na mama direita.</p>
+                </div>
+              </div>
+
+              <!-- PASSO 4 -->
+              <div style="display:flex;align-items:center;gap:1rem;background:white;border:1px solid rgba(232,100,154,0.2);border-radius:12px;padding:1rem;">
+                <div style="flex-shrink:0;">
+                  <svg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="40" cy="40" r="38" fill="#FFF0F5" stroke="#F4A7C0" stroke-width="1.5"/>
+                    <circle cx="20" cy="20" r="10" fill="#D63384"/>
+                    <text x="20" y="25" text-anchor="middle" font-size="12" font-weight="bold" fill="white">4</text>
+                    <!-- figura deitada (de lado) -->
+                    <!-- corpo deitado -->
+                    <rect x="12" y="44" width="56" height="8" rx="4" fill="#F4A7C0" opacity="0.5"/>
+                    <!-- cabeça -->
+                    <circle cx="18" cy="40" r="7" fill="#F4A7C0"/>
+                    <!-- braço levantado -->
+                    <line x1="35" y1="44" x2="35" y2="28" stroke="#F4A7C0" stroke-width="3" stroke-linecap="round"/>
+                    <circle cx="35" cy="25" r="4" fill="#E8649A"/>
+                    <!-- mão apalpando -->
+                    <circle cx="48" cy="42" r="5" fill="#D63384" opacity="0.8"/>
+                    <!-- seta -->
+                    <path d="M 43 42 Q 48 35 53 42" fill="none" stroke="#D63384" stroke-width="1.5" stroke-dasharray="3,2"/>
+                  </svg>
+                </div>
+                <div>
+                  <p style="font-weight:700;color:var(--vermelho-escuro);font-size:0.92rem;margin-bottom:3px;">Passo 4 — Deitada, com braço levantado</p>
+                  <p style="font-size:0.85rem;color:var(--texto-leve);margin:0;">Deite-se de costas e coloque o braço direito atrás da cabeça. Com a mão esquerda, apalpe a mama direita com movimentos circulares. Isso distribui melhor o tecido mamário, facilitando a identificação de nódulos. Repita para o outro lado.</p>
+                </div>
+              </div>
+
+              <!-- PASSO 5 -->
+              <div style="display:flex;align-items:center;gap:1rem;background:white;border:1px solid rgba(232,100,154,0.2);border-radius:12px;padding:1rem;">
+                <div style="flex-shrink:0;">
+                  <svg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="40" cy="40" r="38" fill="#FFF0F5" stroke="#F4A7C0" stroke-width="1.5"/>
+                    <circle cx="20" cy="20" r="10" fill="#D63384"/>
+                    <text x="20" y="25" text-anchor="middle" font-size="12" font-weight="bold" fill="white">5</text>
+                    <!-- mama estilizada -->
+                    <ellipse cx="40" cy="42" rx="14" ry="13" fill="#F4A7C0" opacity="0.5"/>
+                    <!-- mamilo -->
+                    <circle cx="40" cy="42" r="4" fill="#E8649A"/>
+                    <!-- dedos comprimindo mamilo -->
+                    <ellipse cx="35" cy="42" rx="4" ry="3" fill="#D63384" opacity="0.7"/>
+                    <ellipse cx="45" cy="42" rx="4" ry="3" fill="#D63384" opacity="0.7"/>
+                    <!-- setas apontando para o mamilo -->
+                    <line x1="25" y1="42" x2="31" y2="42" stroke="#8B1A1A" stroke-width="2" marker-end="url(#arr)"/>
+                    <line x1="55" y1="42" x2="49" y2="42" stroke="#8B1A1A" stroke-width="2"/>
+                    <polygon points="31,39 31,45 25,42" fill="#8B1A1A"/>
+                    <polygon points="49,39 49,45 55,42" fill="#8B1A1A"/>
+                  </svg>
+                </div>
+                <div>
+                  <p style="font-weight:700;color:var(--vermelho-escuro);font-size:0.92rem;margin-bottom:3px;">Passo 5 — Verifique o mamilo</p>
+                  <p style="font-size:0.85rem;color:var(--texto-leve);margin:0;">Comprima suavemente cada mamilo com os dedos indicador e polegar. Observe se há saída de secreção (líquido, sangue ou pus). Qualquer descarga espontânea deve ser avaliada por um médico.</p>
+                </div>
+              </div>
+
+            </div><!-- fim passo a passo -->
+
+            <!-- O QUE OBSERVAR -->
+            <div style="margin-top:1.2rem;background:#fff5f8;border-radius:12px;padding:1.1rem 1.3rem;border:1px solid rgba(232,100,154,0.25);">
+              <p style="font-weight:700;color:var(--vermelho-escuro);font-size:0.92rem;margin-bottom:0.6rem;">🔍 O que procurar durante o autoexame?</p>
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.4rem 1rem;">
+                <p style="font-size:0.83rem;color:var(--texto-leve);margin:0;">🔴 Caroço ou nódulo endurecido</p>
+                <p style="font-size:0.83rem;color:var(--texto-leve);margin:0;">🔴 Pele com aspecto de casca de laranja</p>
+                <p style="font-size:0.83rem;color:var(--texto-leve);margin:0;">🔴 Saída de líquido pelo mamilo</p>
+                <p style="font-size:0.83rem;color:var(--texto-leve);margin:0;">🔴 Mamilo invertido ou retraído</p>
+                <p style="font-size:0.83rem;color:var(--texto-leve);margin:0;">🔴 Vermelhidão ou inchaço</p>
+                <p style="font-size:0.83rem;color:var(--texto-leve);margin:0;">🔴 Mudança no tamanho ou formato</p>
+              </div>
+            </div>
+
+            <div class="tip" style="margin-top:1rem;">⚠️ Encontrou algo diferente? <strong>Não entre em pânico</strong> — muitas alterações não são câncer. Mas <strong>consulte um médico imediatamente</strong> para uma avaliação profissional.</div>
+          </div><!-- fim autoexame -->
+
+        </div>
+      </div>
+
+      <div class="accordion-item reveal">
+        <button class="accordion-btn" onclick="toggleAcc(this)">
+          <span class="acc-icon">🩺</span>
+          <span class="acc-title">Exames Importantes para Diagnóstico</span>
+          <span class="acc-arrow">▼</span>
+        </button>
+        <div class="accordion-body">
+          <ul>
+            <li><strong>Mamografia:</strong> principal exame para detecção precoce; indicada a partir dos 40 anos (ou antes se houver fatores de risco)</li>
+            <li><strong>Ultrassonografia mamária:</strong> complemento à mamografia, especialmente em mamas densas ou em mulheres jovens</li>
+            <li><strong>Ressonância magnética:</strong> usada em casos específicos, principalmente com alto risco genético</li>
+            <li><strong>Biópsia:</strong> confirma o diagnóstico ao analisar células do tumor em laboratório</li>
+            <li><strong>Exame clínico das mamas:</strong> realizado pelo médico na consulta de rotina</li>
+          </ul>
+          <div class="tip">👉 No Brasil, a mamografia é garantida pelo SUS gratuitamente, principalmente a partir dos 40 anos. Procure a UBS mais próxima para solicitar o exame.</div>
+        </div>
+      </div>
+
+      <div class="accordion-item reveal">
+        <button class="accordion-btn" onclick="toggleAcc(this)">
+          <span class="acc-icon">💊</span>
+          <span class="acc-title">Opções de Tratamento</span>
+          <span class="acc-arrow">▼</span>
+        </button>
+        <div class="accordion-body">
+          <p>O tratamento varia conforme o tipo, estágio e características do tumor. As principais modalidades são:</p>
+          <ul>
+            <li><strong>Cirurgia:</strong> pode ser conservadora (tumorectomia) ou mastectomia (retirada parcial ou total da mama)</li>
+            <li><strong>Radioterapia:</strong> uso de radiação para destruir células cancerosas remanescentes</li>
+            <li><strong>Quimioterapia:</strong> medicamentos que combatem as células cancerosas no organismo todo</li>
+            <li><strong>Hormonioterapia:</strong> bloqueia hormônios que estimulam o crescimento do tumor (para tumores hormônio-dependentes)</li>
+            <li><strong>Imunoterapia e terapia-alvo:</strong> tratamentos mais modernos, personalizados conforme o perfil molecular do tumor</li>
+          </ul>
+          <div class="tip">👉 O SUS oferece desde a prevenção até o tratamento completo do câncer de mama. Todo o tratamento oncológico é garantido pelo sistema público de saúde.</div>
+        </div>
+      </div>
+
+      <div class="accordion-item reveal">
+        <button class="accordion-btn" onclick="toggleAcc(this)">
+          <span class="acc-icon">⚡</span>
+          <span class="acc-title">Desafios no Diagnóstico</span>
+          <span class="acc-arrow">▼</span>
+        </button>
+        <div class="accordion-body">
+          <p>Muitas pessoas ainda descobrem a doença em estágios avançados. Os principais desafios incluem:</p>
+          <ul>
+            <li>Falta de informação sobre a doença e seus sinais</li>
+            <li>Dificuldade de acesso aos exames de imagem, especialmente em regiões remotas</li>
+            <li>Medo do diagnóstico — que pode levar à negação dos sintomas</li>
+            <li>Questões financeiras e sociais que dificultam o acesso ao sistema de saúde</li>
+            <li>Tabus culturais que impedem a busca por atendimento</li>
+          </ul>
+          <div class="tip">👉 Isso pode atrasar o início do tratamento. Quanto mais cedo o diagnóstico, maiores as chances de cura. Não espere — busque ajuda!</div>
+        </div>
+      </div>
+
+      <div class="accordion-item reveal">
+        <button class="accordion-btn" onclick="toggleAcc(this)">
+          <span class="acc-icon">🧠</span>
+          <span class="acc-title">Importância da Informação e Conscientização</span>
+          <span class="acc-arrow">▼</span>
+        </button>
+        <div class="accordion-body">
+          <p>A informação é uma das principais ferramentas para salvar vidas:</p>
+          <ul>
+            <li>Ajuda a reconhecer sinais precoces e agir rapidamente</li>
+            <li>Incentiva a busca por exames preventivos regulares</li>
+            <li>Reduz o medo, o estigma e o preconceito associados ao câncer</li>
+            <li>Fortalece o suporte emocional e familiar às pessoas em tratamento</li>
+            <li>Promove políticas públicas mais efetivas</li>
+          </ul>
+          <div class="tip">👉 Campanhas como o <strong>Outubro Rosa</strong> são importantes, mas a conscientização deve acontecer o ano todo! Compartilhe este conteúdo e salve vidas.</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- MAPA -->
+<section id="mapa">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">Espírito Santo</span>
+      <h2 class="section-title">Onde Buscar Ajuda</h2>
+      <p class="section-subtitle">Hospitais, clínicas oncológicas e unidades de saúde no Estado do Espírito Santo.</p>
+    </div>
+
+    <div class="map-tabs reveal">
+      <button class="map-tab active" onclick="switchTab('lista-hospitais', this)">🏥 Hospitais e Oncologia</button>
+      <button class="map-tab" onclick="switchTab('lista-ubs', this)">🏠 Unidades de Saúde</button>
+    </div>
+
+    <!-- LISTA HOSPITAIS (padrão visível) -->
+    <div id="lista-hospitais" class="places-list reveal">
+      <div class="place-card">
+        <span class="place-icon">🏥</span>
+        <div class="place-info">
+          <h4>Hospital Santa Rita / AFECC</h4>
+          <p>📍 Av. Mal. Campos, 1579 – Santa Cecília, Vitória – ES</p>
+          <p>📞 (27) 3334-8000 | Atendimento 24h</p>
+          <span class="place-badge badge-hospital">Hospital Referência Oncológica</span>
+        </div>
+      </div>
+      <div class="place-card">
+        <span class="place-icon">🩺</span>
+        <div class="place-info">
+          <h4>Oncomédica</h4>
+          <p>📍 Av. Leitão da Silva, 981 – Gurigica, Vitória – ES</p>
+          <p>📞 (27) 3348-5444 | Seg–Sex 7h–18h</p>
+          <span class="place-badge badge-onco">Clínica Oncológica</span>
+        </div>
+      </div>
+      <div class="place-card">
+        <span class="place-icon">🩺</span>
+        <div class="place-info">
+          <h4>Oncomédica – Enseada do Suá</h4>
+          <p>📍 R. Manoel Feu Subtil, 120 – Enseada do Suá, Vitória – ES</p>
+          <p>📞 (27) 2127-4444 | Seg–Sex 8h–18h</p>
+          <span class="place-badge badge-onco">Clínica Oncológica</span>
+        </div>
+      </div>
+      <div class="place-card">
+        <span class="place-icon">🩺</span>
+        <div class="place-info">
+          <h4>Oncoclínicas – Praia da Costa</h4>
+          <p>📍 R. Dr. Jairo de Matos Pereira, 599 – Vila Velha – ES</p>
+          <p>📞 (27) 3224-5944 | Seg–Sex 7h–18h</p>
+          <span class="place-badge badge-onco">Clínica Oncológica</span>
+        </div>
+      </div>
+      <div class="place-card">
+        <span class="place-icon">🩺</span>
+        <div class="place-info">
+          <h4>Oncologia Meridional – Serra</h4>
+          <p>📍 R. Um A – Civit II, Serra – ES</p>
+          <p>📞 (27) 2104-7192 | Seg–Sex 8h–18h</p>
+          <span class="place-badge badge-onco">Clínica Oncológica</span>
+        </div>
+      </div>
+      <div class="place-card">
+        <span class="place-icon">🏥</span>
+        <div class="place-info">
+          <h4>Hospital Estadual Central</h4>
+          <p>📍 R. São José, 76 – Parque Moscoso, Vitória – ES</p>
+          <p>📞 (27) 3636-4701 | Atendimento 24h</p>
+          <span class="place-badge badge-hospital">Hospital Público Estadual</span>
+        </div>
+      </div>
+      <div class="place-card">
+        <span class="place-icon">🏥</span>
+        <div class="place-info">
+          <h4>Hospital Estadual Antônio Bezerra de Faria</h4>
+          <p>📍 R. Liberalino Lima, s/n – Olaria, Vila Velha – ES</p>
+          <p>📞 (27) 3636-3514 | Atendimento 24h</p>
+          <span class="place-badge badge-hospital">Hospital Público Estadual</span>
+        </div>
+      </div>
+      <div class="place-card">
+        <span class="place-icon">🏥</span>
+        <div class="place-info">
+          <h4>Hospital Estadual Dório Silva</h4>
+          <p>📍 Av. Eldes Scherrer Souza, s/n – Laranjeiras, Serra – ES</p>
+          <p>📞 (27) 3218-9200 | Atendimento 24h</p>
+          <span class="place-badge badge-hospital">Hospital Público Estadual</span>
+        </div>
+      </div>
+      <div class="place-card">
+        <span class="place-icon">🏥</span>
+        <div class="place-info">
+          <h4>Hospital Evangélico de Vila Velha</h4>
+          <p>📍 R. Vênus, s/n – Alecrim, Vila Velha – ES</p>
+          <p>📞 (27) 2121-3777 | Atendimento 24h</p>
+          <span class="place-badge badge-hospital">Hospital</span>
+        </div>
+      </div>
+      <div class="place-card">
+        <span class="place-icon">🏥</span>
+        <div class="place-info">
+          <h4>Hospital Evangélico de Cachoeiro de Itapemirim</h4>
+          <p>📍 R. Manoel Braga Machado, 2 – Cachoeiro de Itapemirim – ES</p>
+          <p>📞 (28) 3526-6166 | Atendimento 24h</p>
+          <span class="place-badge badge-hospital">Hospital Referência Sul do ES</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- LISTA UBS -->
+    <div id="lista-ubs" class="places-list reveal" style="display:none">
+
+      <!-- INTRO -->
+      <div style="background:linear-gradient(135deg,#ffeef5,#ffd6e7);border-radius:14px;padding:1.2rem 1.4rem;border-left:4px solid var(--rosa-vivo);margin-bottom:0.4rem;">
+        <p style="font-weight:700;color:var(--vermelho-escuro);font-size:0.95rem;margin-bottom:0.3rem;">🏠 Como encontrar a UBS do seu bairro</p>
+        <p style="font-size:0.86rem;color:var(--texto-leve);margin:0;">Cada cidade do Espírito Santo tem o seu próprio site com a lista completa das Unidades Básicas de Saúde ativas. Clique no link da sua cidade, siga o passo a passo e localize a UBS mais próxima de você.</p>
+      </div>
+
+      <!-- PASSO A PASSO GERAL -->
+      <div style="background:white;border:1px solid rgba(232,100,154,0.2);border-radius:14px;padding:1.2rem 1.4rem;margin-bottom:0.4rem;">
+        <p style="font-weight:700;color:var(--vermelho-escuro);font-size:0.92rem;margin-bottom:0.8rem;">📋 Passo a passo ao acessar o site da sua prefeitura:</p>
+        <div style="display:flex;flex-direction:column;gap:0.5rem;">
+          <div style="display:flex;gap:0.8rem;align-items:flex-start;">
+            <span style="background:var(--rosa-vivo);color:white;border-radius:50%;width:24px;height:24px;display:flex;align-items:center;justify-content:center;font-size:0.75rem;font-weight:700;flex-shrink:0;margin-top:2px;">1</span>
+            <p style="font-size:0.87rem;color:var(--texto-leve);margin:0;"><strong>Clique no link da sua cidade</strong> abaixo. Você será direcionado ao site oficial da prefeitura.</p>
+          </div>
+          <div style="display:flex;gap:0.8rem;align-items:flex-start;">
+            <span style="background:var(--rosa-vivo);color:white;border-radius:50%;width:24px;height:24px;display:flex;align-items:center;justify-content:center;font-size:0.75rem;font-weight:700;flex-shrink:0;margin-top:2px;">2</span>
+            <p style="font-size:0.87rem;color:var(--texto-leve);margin:0;"><strong>Na página aberta, procure a lista de unidades.</strong> Ela geralmente aparece organizada por regiões ou bairros. Role a tela para baixo se necessário.</p>
+          </div>
+          <div style="display:flex;gap:0.8rem;align-items:flex-start;">
+            <span style="background:var(--rosa-vivo);color:white;border-radius:50%;width:24px;height:24px;display:flex;align-items:center;justify-content:center;font-size:0.75rem;font-weight:700;flex-shrink:0;margin-top:2px;">3</span>
+            <p style="font-size:0.87rem;color:var(--texto-leve);margin:0;"><strong>Localize o nome do seu bairro</strong> ou de um bairro próximo na lista. Cada UBS indica quais bairros ela atende.</p>
+          </div>
+          <div style="display:flex;gap:0.8rem;align-items:flex-start;">
+            <span style="background:var(--rosa-vivo);color:white;border-radius:50%;width:24px;height:24px;display:flex;align-items:center;justify-content:center;font-size:0.75rem;font-weight:700;flex-shrink:0;margin-top:2px;">4</span>
+            <p style="font-size:0.87rem;color:var(--texto-leve);margin:0;"><strong>Anote o endereço e telefone</strong> da UBS correspondente ao seu bairro.</p>
+          </div>
+          <div style="display:flex;gap:0.8rem;align-items:flex-start;">
+            <span style="background:var(--rosa-vivo);color:white;border-radius:50%;width:24px;height:24px;display:flex;align-items:center;justify-content:center;font-size:0.75rem;font-weight:700;flex-shrink:0;margin-top:2px;">5</span>
+            <p style="font-size:0.87rem;color:var(--texto-leve);margin:0;"><strong>Dirija-se à unidade</strong> com documento de identidade (RG ou CPF), cartão SUS e comprovante de residência para se cadastrar e agendar uma consulta ou solicitar mamografia.</p>
+          </div>
+        </div>
+        <div style="background:var(--rosa-claro);border-left:3px solid var(--rosa-vivo);border-radius:0 8px 8px 0;padding:9px 12px;margin-top:0.8rem;">
+          <p style="font-size:0.83rem;color:var(--rosa-vivo);font-weight:500;margin:0;">💡 <strong>Dica:</strong> Não sabe o nome do seu bairro? Use o CEP da sua residência junto com o nome da cidade no site para encontrar a unidade mais próxima.</p>
+        </div>
+      </div>
+
+      <!-- VITÓRIA -->
+      <div class="place-card">
+        <span class="place-icon">🏙️</span>
+        <div class="place-info" style="width:100%;">
+          <h4>Vitória — 29 UBS distribuídas em 6 regiões de saúde</h4>
+          <p>📍 Organizada por regiões: Centro, Maruípe, Santo Antônio, São Pedro, Continental e Praia do Suá</p>
+          <p>⏰ Seg–Sex 7h–17h (6 unidades com horário ampliado, noturno e fins de semana)</p>
+          <a href="https://www.vitoria.es.gov.br/semus/unidades-basicas-de-saude" target="_blank"
+             style="display:inline-block;margin-top:8px;background:var(--rosa-vivo);color:white;padding:7px 16px;border-radius:20px;text-decoration:none;font-size:0.8rem;font-weight:600;">
+            🔗 Ver UBS de Vitória
+          </a>
+          <p style="font-size:0.8rem;color:var(--texto-leve);margin-top:6px;font-style:italic;">➡️ No site: role a página para ver a lista completa por região. Clique no nome da UBS para ver endereço, bairros atendidos e telefone.</p>
+        </div>
+      </div>
+
+      <!-- VILA VELHA -->
+      <div class="place-card">
+        <span class="place-icon">🏙️</span>
+        <div class="place-info" style="width:100%;">
+          <h4>Vila Velha — UBS por regiões administrativas</h4>
+          <p>📍 Unidades distribuídas pelas regiões I a V do município</p>
+          <p>⏰ Seg–Sex 7h–17h (algumas com atendimento noturno)</p>
+          <a href="https://www.vilavelha.es.gov.br/paginas/saude-unidades-de-saude-por-regioes-administrativas" target="_blank"
+             style="display:inline-block;margin-top:8px;background:var(--rosa-vivo);color:white;padding:7px 16px;border-radius:20px;text-decoration:none;font-size:0.8rem;font-weight:600;">
+            🔗 Ver UBS de Vila Velha
+          </a>
+          <p style="font-size:0.8rem;color:var(--texto-leve);margin-top:6px;font-style:italic;">➡️ No site: a lista aparece organizada por regiões. Cada card mostra o nome da UBS, endereço e bairros atendidos. Também é possível agendar consultas online pelo portal <strong>saude.vilavelha.es.gov.br</strong>.</p>
+        </div>
+      </div>
+
+      <!-- SERRA -->
+      <div class="place-card">
+        <span class="place-icon">🏙️</span>
+        <div class="place-info" style="width:100%;">
+          <h4>Serra — 39 unidades de saúde (UBS e USF)</h4>
+          <p>📍 Organizada em 6 regiões: Feu Rosa, Serra Dourada, Novo Horizonte, Serra Sede, Boa Vista e Jacaraípe</p>
+          <p>⏰ Seg–Sex 7h–17h | Sábados: programa "Sábado Saúde" nas Unidades Regionais</p>
+          <a href="https://www.serra.es.gov.br/site/pagina/a-estrutura-da-saude-na-serra" target="_blank"
+             style="display:inline-block;margin-top:8px;background:var(--rosa-vivo);color:white;padding:7px 16px;border-radius:20px;text-decoration:none;font-size:0.8rem;font-weight:600;">
+            🔗 Ver estrutura de saúde da Serra
+          </a>
+          <p style="font-size:0.8rem;color:var(--texto-leve);margin-top:6px;font-style:italic;">➡️ No site: clique na sua região ou use o "Guia de Serviços" para buscar pelo nome da unidade. Cada página de UBS detalha bairros, documentos necessários e como agendar.</p>
+        </div>
+      </div>
+
+      <!-- CARIACICA -->
+      <div class="place-card">
+        <span class="place-icon">🏙️</span>
+        <div class="place-info" style="width:100%;">
+          <h4>Cariacica — UBS com agendamento online (Minha Saúde)</h4>
+          <p>📍 Unidades em bairros como Alto Lage, Bela Vista, Itaquari, Flexal, Valparaíso, entre outros</p>
+          <p>⏰ Seg–Sex 7h–16h (algumas unidades funcionam fins de semana)</p>
+          <a href="https://cariacica.es.gov.br/pagina/ler/541/unidades-basicas-de-saude-" target="_blank"
+             style="display:inline-block;margin-top:8px;background:var(--rosa-vivo);color:white;padding:7px 16px;border-radius:20px;text-decoration:none;font-size:0.8rem;font-weight:600;">
+            🔗 Ver UBS de Cariacica
+          </a>
+          <p style="font-size:0.8rem;color:var(--texto-leve);margin-top:6px;font-style:italic;">➡️ No site: a lista mostra cada unidade com endereço e horário. Para agendar consultas online, acesse também <strong>minhasaude.cariacica.es.gov.br</strong> — todo dia 25 abrem 10 mil vagas mensais.</p>
+        </div>
+      </div>
+
+      <!-- GUARAPARI -->
+      <div class="place-card">
+        <span class="place-icon">🏙️</span>
+        <div class="place-info" style="width:100%;">
+          <h4>Guarapari — UBS e Centros de Saúde por bairros e distritos</h4>
+          <p>📍 Inclui unidades nos distritos rurais e áreas litorâneas como Meaípe, Setiba, Muquiçaba e outros</p>
+          <p>⏰ Seg–Sex 7h–16h (horários variados por unidade)</p>
+          <a href="https://www.guarapari.es.gov.br/pagina/ler/2136/semsa-unidades-de-saude" target="_blank"
+             style="display:inline-block;margin-top:8px;background:var(--rosa-vivo);color:white;padding:7px 16px;border-radius:20px;text-decoration:none;font-size:0.8rem;font-weight:600;">
+            🔗 Ver UBS de Guarapari
+          </a>
+          <p style="font-size:0.8rem;color:var(--texto-leve);margin-top:6px;font-style:italic;">➡️ No site: a lista apresenta cada unidade com endereço, cobertura de bairros, equipe disponível e serviços oferecidos (consulta, vacina, odontologia etc.).</p>
+        </div>
+      </div>
+
+      <!-- CACHOEIRO -->
+      <div class="place-card">
+        <span class="place-icon">🏙️</span>
+        <div class="place-info" style="width:100%;">
+          <h4>Cachoeiro de Itapemirim — 32 UBS (região Sul do ES)</h4>
+          <p>📍 Unidades na zona urbana e rural, incluindo distritos de Gruta, Independência, Monte Verde e Santa Fé</p>
+          <p>⏰ Seg–Sex 7h–16h</p>
+          <a href="https://www.cachoeiro.es.gov.br/saude-semus/unidades-basicas-de-saude/" target="_blank"
+             style="display:inline-block;margin-top:8px;background:var(--rosa-vivo);color:white;padding:7px 16px;border-radius:20px;text-decoration:none;font-size:0.8rem;font-weight:600;">
+            🔗 Ver UBS de Cachoeiro
+          </a>
+          <p style="font-size:0.8rem;color:var(--texto-leve);margin-top:6px;font-style:italic;">➡️ No site: cada UBS é listada com nome, endereço e equipe. O município também conta com pontos de apoio rural atendidos por médico ao menos uma vez por semana.</p>
+        </div>
+      </div>
+
+      <!-- PARA OUTRAS CIDADES -->
+      <div style="background:var(--creme);border:1px dashed var(--rosa-medio);border-radius:14px;padding:1.1rem 1.3rem;text-align:center;">
+        <p style="font-weight:700;color:var(--vermelho-escuro);font-size:0.92rem;margin-bottom:0.4rem;">🗺️ Não encontrou sua cidade?</p>
+        <p style="font-size:0.85rem;color:var(--texto-leve);margin-bottom:0.8rem;">Acesse o portal do Ministério da Saúde para localizar qualquer UBS no Brasil pelo CEP ou nome do município:</p>
+        <a href="https://cnes.datasus.gov.br/pages/estabelecimentos/consulta.jsp" target="_blank"
+           style="display:inline-block;background:var(--vermelho);color:white;padding:9px 20px;border-radius:20px;text-decoration:none;font-size:0.83rem;font-weight:600;margin-bottom:0.5rem;">
+          🔗 Buscar UBS pelo CNES (Ministério da Saúde)
+        </a>
+        <p style="font-size:0.8rem;color:var(--texto-leve);margin:0.5rem 0 0;">Ou ligue gratuitamente para o <strong>Disque Saúde 136</strong> (24h) para obter informações sobre unidades na sua cidade.</p>
+      </div>
+
+    </div>
+
+
+  </div>
+</section>
+
+<!-- CONTATO / EQUIPE -->
+<section id="contato">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">Quem Somos</span>
+      <h2 class="section-title">Nossa Equipe e Contatos Úteis</h2>
+      <p class="section-subtitle">Acadêmicas comprometidas com a conscientização e a prevenção do câncer de mama.</p>
+    </div>
+    <div class="contato-grid">
+      <div class="contato-info reveal">
+        <div class="contato-item">
+          <span class="contato-item-icon">📞</span>
+          <div class="contato-item-text">
+            <h4>Disque Saúde</h4>
+            <p><strong>136</strong> — Informações de saúde pública, 24h, gratuito</p>
+          </div>
+        </div>
+        <div class="contato-item">
+          <span class="contato-item-icon">🎗️</span>
+          <div class="contato-item-text">
+            <h4>INCA – Instituto Nacional de Câncer</h4>
+            <p><strong>inca.gov.br</strong> — Informações sobre câncer, tratamento e prevenção</p>
+          </div>
+        </div>
+        <div class="contato-item">
+          <span class="contato-item-icon">🏥</span>
+          <div class="contato-item-text">
+            <h4>AFECC – Vitória/ES</h4>
+            <p><strong>(27) 3334-8058</strong> — Associação Feminina de Educação e Combate ao Câncer</p>
+          </div>
+        </div>
+        <div class="contato-item">
+          <span class="contato-item-icon">💻</span>
+          <div class="contato-item-text">
+            <h4>Agendamento SUS</h4>
+            <p><strong>sisreg.saude.gov.br</strong> — Regulação e agendamento de exames pelo SUS</p>
+          </div>
+        </div>
+      </div>
+      <div class="contato-team reveal">
+        <h3>🌸 Quem Somos</h3>
+        <p class="subtitle">Acadêmicas de Biomedicina — Multivix</p>
+        <div class="team-members">
+          <div class="team-member">
+            <div class="member-avatar">👩‍⚕️</div>
+            <span class="member-name">Clara Ferreira Santos</span>
+          </div>
+          <div class="team-member">
+            <div class="member-avatar">👩‍⚕️</div>
+            <span class="member-name">Karinny Fernandes Teixeira</span>
+          </div>
+          <div class="team-member">
+            <div class="member-avatar">👩‍⚕️</div>
+            <span class="member-name">Lorena Pereira Frasson</span>
+          </div>
+          <div class="team-member">
+            <div class="member-avatar">👩‍⚕️</div>
+            <span class="member-name">Maria Vitória Costa Batista</span>
+          </div>
+          <div class="team-member">
+            <div class="member-avatar">👩‍⚕️</div>
+            <span class="member-name">Maria Vitória Vieira Freire</span>
+          </div>
+        </div>
+        <div class="multivix-badge">🎓 Faculdade Multivix – Biomedicina</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">🎗️ Câncer de Mama</div>
+  <span class="footer-heart">♥</span>
+  <p>"A informação salva vidas. O cuidado transforma histórias."</p>
+  <p style="margin-top:0.8rem;">Desenvolvido por acadêmicas de Biomedicina — Multivix | Espírito Santo</p>
+  <p style="font-size:0.78rem;margin-top:0.5rem;opacity:0.5;">Este site tem fins educativos. Em caso de sintomas, procure um profissional de saúde.</p>
+</footer>
+
+<script>
+  // ===== HAMBURGER =====
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+
+  hamburger.addEventListener('click', () => {
+    mobileMenu.classList.toggle('open');
+  });
+
+  function closeMobile() {
+    mobileMenu.classList.remove('open');
+  }
+
+  // Fechar ao clicar fora
+  document.addEventListener('click', (e) => {
+    if (!hamburger.contains(e.target) && !mobileMenu.contains(e.target)) {
+      mobileMenu.classList.remove('open');
+    }
+  });
+
+  // ===== ACCORDION =====
+  function toggleAcc(btn) {
+    const body = btn.nextElementSibling;
+    const isOpen = body.classList.contains('open');
+
+    // Fechar todos
+    document.querySelectorAll('.accordion-body').forEach(b => b.classList.remove('open'));
+    document.querySelectorAll('.accordion-btn').forEach(b => b.classList.remove('open'));
+
+    if (!isOpen) {
+      body.classList.add('open');
+      btn.classList.add('open');
+    }
+  }
+
+  // ===== TABS MAPA =====
+  function switchTab(tabId, btn) {
+    document.getElementById('lista-hospitais').style.display = 'none';
+    document.getElementById('lista-ubs').style.display = 'none';
+    document.querySelectorAll('.map-tab').forEach(b => b.classList.remove('active'));
+    const el = document.getElementById(tabId);
+    if (el) el.style.display = 'flex';
+    btn.classList.add('active');
+  }
+
+  // ===== NAV LINKS ACTIVE =====
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-links a');
+
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(s => {
+      if (window.scrollY >= s.offsetTop - 100) current = s.id;
+    });
+    navLinks.forEach(a => {
+      a.classList.remove('active');
+      if (a.getAttribute('href') === '#' + current) a.classList.add('active');
+    });
+  });
+
+  // ===== SCROLL REVEAL =====
+  const reveals = document.querySelectorAll('.reveal');
+
+  function revealVisible() {
+    reveals.forEach(el => {
+      // Elementos dentro de container display:none ficam visíveis imediatamente
+      const hiddenParent = el.closest('[style*="display:none"]');
+      if (hiddenParent) { el.classList.add('visible'); return; }
+      const rect = el.getBoundingClientRect();
+      if (rect.top < window.innerHeight + 60) {
+        el.classList.add('visible');
+      }
+    });
+  }
+
+  // Suporte a IntersectionObserver (fallback para scroll simples em celulares antigos)
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          observer.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0, rootMargin: '60px 0px 60px 0px' });
+
+    reveals.forEach(el => {
+      if (!el.classList.contains('visible')) observer.observe(el);
+    });
+  } else {
+    // Fallback: scroll event para navegadores sem IntersectionObserver
+    window.addEventListener('scroll', revealVisible, { passive: true });
+  }
+
+  // Roda na carga, no DOMContentLoaded e no load para garantir no celular
+  revealVisible();
+  document.addEventListener('DOMContentLoaded', revealVisible);
+  window.addEventListener('load', revealVisible);
+  // Segundo disparo após 300ms para cobrir casos de renderização lenta em mobile
+  setTimeout(revealVisible, 300);
+  setTimeout(revealVisible, 800);
+</script>
+</body>
+</html>
